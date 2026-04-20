@@ -1,0 +1,21 @@
+```gitignore
+# Dependencies
+node_modules/
+venv/
+
+# Environment Variables
+.env
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Build Output
+dist/
+build/
+
+# macOS Files
+.DS_Store
+```
